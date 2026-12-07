@@ -5,7 +5,7 @@ draft: false
 summary: "An overview of ROTOTILLER"
 ---
 
-![Image Abstract](Image_abstract.png "Image Abstract")
+![Image Abstract](Image_abstract.png?width=1600 "Image Abstract")
 
 ## **DISCLAIMER**
 
@@ -17,7 +17,7 @@ And yes, I absolutely worked backwards from "rototiller" to get that title, the 
 
 The paper is open access, and this post is only a short overview. For the full details, see [ROTOTILLER on MDPI](https://www.mdpi.com/2218-6581/15/10/189) (DOI: 10.3390/robotics15100189).
 
-![robot fleet](dynamic_scenario_simulation.png "A fleet of robots in a logistics environment")
+![robot fleet](dynamic_scenario_simulation.png?width=1200 "A fleet of robots in a logistics environment")
 
 ## The problem
 
@@ -42,7 +42,7 @@ I built on an earlier framework, extended-SPADES, which already coupled task ass
 
 **2. Fast cost estimates.** To decide which robot should take which job, the system needs an estimate of the travel distance between every robot and every station. Running a full motion planner for each possible pairing is too slow. Instead, I reduce the map to a skeleton of the free space (essentially the centerlines of corridors and rooms) and compute distances on that graph. These estimates are approximate but accurate enough to compare assignment options, while the more expensive trajectory optimization is reserved for the paths the robots actually follow.
 
-![graph generation](Graph_and_detection.png "Multiple robots share detections across the map, so that the generated graph is omogeneous amongs them")
+![graph generation](Graph_and_detection.png?width=1200 "Multiple robots share detections across the map, so that the generated graph is omogeneous amongst them")
 
 ## Results
 
@@ -54,8 +54,8 @@ I evaluated the system in simulation. The main results are:
 
 
 
-![collision avoidance](Collision_Avoidance.png "Robots planning in advance in order to avoid each other")
-![lane keeping](Lanes.png "We can see a Lane keeping behavior for robots moving in the same direction")
+![collision avoidance](Collision_Avoidance.png "Robots planning in advance in order to avoid each other, left robot trajectory in blue, right robot trajectory in red")
+![lane keeping](Lanes.png "We can see a lane-keeping behavior from robots moving in the same direction")
 
 ## Why it matters
 
